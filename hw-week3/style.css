@@ -13,6 +13,14 @@ main {
     width: min(100% - 2rem, 72rem);
     margin-inline: auto;
 }
+.cards1 {
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+}
+.cards2{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+}
 
 .card {
     padding: 1rem;
@@ -22,5 +30,12 @@ main {
 
 .card a {
     color: #222;
+}
+
+.links{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
 }
 
