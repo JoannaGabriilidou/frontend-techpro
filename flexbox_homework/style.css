@@ -1,0 +1,64 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    max-width: 800px;
+    margin: 24px auto;
+    padding: 0 16px;
+    color: #222;
+}
+
+.container {
+    background-color: #eee;
+    min-height: 120px;
+    border: 1px solid #ccc;
+}
+
+.item {
+    background-color: #c43d12;
+    color: white;
+    height: 48px;
+    line-height: 48px;
+    text-align: center;
+    border-radius: 4px;
+}
+
+.alignment .item {
+    width: 60px;
+}
+
+.sidebar {
+    background-color: #333;
+}
+
+/* Γράψτε τη CSS απο εδώ και κάτω */
+.alignment{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.gallery{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.gallery .item{
+    flex-shrink: 0;
+    flex-basis: 150px;
+}
+
+.container .layout{
+    display: flex;
+    gap: 20px;
+}
+.item.sidebar{
+    flex: 0 0 200px;
+}
+
+.item .content{
+    flex-grow: 1;
+}
