@@ -32,14 +32,10 @@ main {
     color: #222;
 }
 
-.links{
-    position:absolute;
-    bottom:1rem;
-    left:1rem;
-    right:1rem;
+.card .links{
     display:flex;
     justify-content:center;
     align-items:flex-end;
-    align-content:flex-end; /* i cant figure out how to put the links in the bottom end of every box*/
+    align-content:flex-end; /* don't know how to put links at the bottom of each card*/
 }
 

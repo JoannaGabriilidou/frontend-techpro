@@ -51,14 +51,17 @@ body {
     flex-basis: 150px;
 }
 
-.container .layout{
+.container.layout{
     display: flex;
+    justify-content: flex-start;
     gap: 20px;
 }
 .item.sidebar{
-    flex: 0 0 200px;
+    flex-basis: 200px;
+    flex-grow:0 ;
+    flex-shrink: 0;
 }
 
-.item .content{
+.item.content{
     flex-grow: 1;
 }
