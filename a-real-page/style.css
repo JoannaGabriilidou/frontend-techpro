@@ -1,69 +1,72 @@
-:root{
-    --font: 'Courier New' , Courier, monospace;
-    --bg1: blannchedalmond;
-    --bg2: rgb(221, 89, 40);
-    --bg3: whitesmoke; 
+:root {
+  --font: "Courier New", Courier, monospace;
+  --bg1: rgb(231, 231, 231);
+  --bg2: rgb(221, 89, 40);
 }
 
-body{
-    margin: 0;
-    background-color: var(--bg1);
+body {
+  margin: 0;
+  background-color: var(--bg1);
 }
 
-.container{
-    margin: 40px auto;
-    padding: 20px;
-    gap : 1rem;
-    display:grid;
+.container {
+  margin: 40px auto;
+  padding: 20px;
+  gap: 1rem;
+  display: grid;
 }
 
-.site-header.container .logo{
-    font-weight: 900;
-    color: rgb(37, 36, 36);
-    font-size: 25px;
-    text-decoration: none;
+@media (min-width: 765px) {
+  .container {
+    grid-template-columns: repeat(3, 1fr);
+    grid-area: "hero hero hero" "card card card";
+  }
 }
 
-.site-header.container a{
-    color:rgb(73, 72, 72);
-    text-decoration: none;
-    font-size: 20px;
+.site-header.container .logo {
+  font-weight: 900;
+  color: rgb(37, 36, 36);
+  font-size: 25px;
+  text-decoration: none;
 }
-.site-header.container{
-    display:flex;
 
+.site-header.container a {
+  color: rgb(73, 72, 72);
+  text-decoration: none;
+  font-size: 20px;
+}
+.site-header.container {
+  display: flex;
 }
 .container .hero {
-    display: flex;
-    flex-direction: column;
-    background-color: #fff0eb;
-    border: 1px solid #ddd;
-    border-radius: 8px;
-    padding: 20px;
-
+  display: flex;
+  flex-direction: column;
+  background-color: #fff0eb;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
 }
-.hero .button{
-    text-decoration: none;
-    font-weight: 900;
-    color:black;
-    background-color: var(--bg2);
-    margin-top: auto;
-    align-self: flex-start;
-    padding: 10px 16px;
-    border-radius: 4px;
-}
-
-.card{
-    display: flex;
-    flex-direction: column;
-    background-color: white;
-    border: 1px solid #ddd;
-    border-radius: 8px;
-    padding: 10px;
-    margin-top: 20px;
-    
+.hero .button {
+  text-decoration: none;
+  font-weight: 900;
+  color: black;
+  background-color: var(--bg2);
+  margin-top: auto;
+  align-self: flex-start;
+  padding: 10px 16px;
+  border-radius: 4px;
 }
 
-.site-footer.container{
-    color: rgb(139, 139, 139);
+.card {
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  margin-top: 20px;
+}
+
+.site-footer.container {
+  color: rgb(43, 39, 39);
 }
