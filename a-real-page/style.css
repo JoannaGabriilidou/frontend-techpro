@@ -4,6 +4,10 @@
   --bg2: rgb(221, 89, 40);
 }
 
+* {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
   background-color: var(--bg1);
@@ -13,10 +17,17 @@ body {
   margin: 0 auto;
   padding: 0 20px;
   width: 100%;
-  max-width: 1040px;
 }
 
 .site-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-top: 20px;
+  padding-bottom: 14px;
+}
+
+.logo {
   font-weight: 800;
   color: #181818;
   font-size: 1.25rem;
@@ -25,7 +36,7 @@ body {
 
 .site-header nav {
   display: flex;
-  gap: 18px;
+  gap: 14px;
 }
 
 .site-header nav a {

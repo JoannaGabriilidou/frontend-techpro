@@ -1,0 +1,53 @@
+h1 {
+  color: #2971d0;
+}
+
+a {
+  color: #18d18d;
+}
+
+button {
+  border: 0;
+  color: #ffffff;
+  background-color: #2971d0;
+  border-radius: 18px;
+  padding: 8px;
+}
+
+.error {
+  /*
+  color: $error;
+  border-color: $error;
+  border-style: solid;
+  margin: $base-margin;
+  padding: $base-padding;
+  border-radius: $base-border-radius;
+  border-width: $base-border-thickness;*/
+  color: #ca3126;
+  border-color: #ca3126;
+  border-style: solid;
+  margin: 8px;
+  padding: 8px;
+  border-radius: 18px;
+  border-width: 1px;
+}
+
+.notification {
+  /*
+  color: $secondary;
+  border-color: $secondary;
+  border-style: solid;
+  margin: $base-margin;
+  padding: $base-padding;
+  border-radius: $base-border-radius;
+  border-width: $base-border-thickness;*/
+  color: #18d18d;
+  border-color: #18d18d;
+  border-style: solid;
+  margin: 8px;
+  padding: 8px;
+  border-radius: 18px;
+  border-width: 1px;
+}
+
+/*# sourceMappingURL=style.css.map */

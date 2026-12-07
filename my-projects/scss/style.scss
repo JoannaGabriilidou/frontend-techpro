@@ -1,0 +1,66 @@
+@use "variables" as *;
+
+h1 {
+  color: $primary;
+}
+
+a {
+  color: $secondary;
+}
+
+button {
+  border: 0;
+  color: $base-font-color;
+  background-color: $primary;
+  border-radius: $base-border-radius;
+  padding: $base-padding;
+}
+
+@mixin exer($fg, $bg) {
+  color: $fg;
+  border-color: $bg;
+  border-style: solid;
+  margin: $base-margin;
+  padding: $base-padding;
+  border-radius: $base-border-radius;
+  border-width: $base-border-thickness;
+}
+
+.paragraph-base {
+  border-style: solid;
+  margin: $base-margin;
+  padding: $base-padding;
+  border-radius: $base-border-radius;
+  border-width: $base-border-thickness;
+}
+
+.error {
+  /*
+  color: $error;
+  border-color: $error;
+  border-style: solid;
+  margin: $base-margin;
+  padding: $base-padding;
+  border-radius: $base-border-radius;
+  border-width: $base-border-thickness;*/
+  // @include exer($error, $error);
+  @extend .paragraph-base;
+  color: $error;
+  border-color: $error;
+}
+
+.notification {
+  /*
+  color: $secondary;
+  border-color: $secondary;
+  border-style: solid;
+  margin: $base-margin;
+  padding: $base-padding;
+  border-radius: $base-border-radius;
+  border-width: $base-border-thickness;*/
+  //@include exer($secondary, $secondary);
+
+  @extend .paragraph-base;
+  color: $secondary;
+  border-color: $secondary;
+}
