@@ -1,5 +1,4 @@
 :root {
-  --font: "Courier New", Courier, monospace;
   --bg1: rgb(231, 231, 231);
   --bg2: rgb(221, 89, 40);
 }
@@ -17,6 +16,7 @@ body {
   margin: 0 auto;
   padding: 0 20px;
   width: 100%;
+  box-sizing: border-box;
 }
 
 .site-header {
@@ -75,10 +75,10 @@ main.container {
   color: #333;
 }
 
-.hero .botton {
+.hero .button {
   text-decoration: none;
   font-weight: 700;
-  font-size: 0.95px;
+  font-size: 0.95rem;
   color: #111;
   background-color: var(--bg2);
   padding: 12px 20px;
@@ -142,5 +142,8 @@ main.container {
 
   .hero h1 {
     font-size: 3rem;
+  }
+  .site-header {
+    justify-content: space-between;
   }
 }
